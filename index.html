@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Jonathan Fragoso — Portfólio</title>
+<meta name="description" content="Portfólio oficial de Jonathan Fragoso: 24 sites, 2 projetos interativos e 10 convites em HTML, CSS e JavaScript.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="topbar">
+      <a class="brand" href="#topo"><span class="brand-mark">&lt;/&gt;</span><span>Jonathan Fragoso<small>Desenvolvedor web · Ponta Grossa, PR</small></span></a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a class="cta" href="#pedido">Pedir um site</a>
+      </nav>
+    </div>
+
+    <div class="hero-grid" id="topo">
+      <div>
+        <h1>Sites que se movem.<br>Negócios que <span class="hl">aparecem.</span></h1>
+        <p class="hero-lead">Sou <strong>Jonathan Fragoso</strong>, desenvolvedor web em formação. Crio páginas com parallax, animações na rolagem, cardápios, lojas e agendamento pelo WhatsApp — e convites interativos que abrem como um presente.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#projetos">Ver os 36 projetos ↓</a>
+          <a class="btn btn-ghost" href="#pedido">Quero um site assim</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>24<i>+</i></b><span>sites publicados</span></div>
+          <div class="stat"><b>10</b><span>convites interativos</span></div>
+          <div class="stat"><b>93<i>/100</i></b><span>Algoritmos · UNOPAR</span></div>
+        </div>
+      </div>
+      <div class="collage" aria-hidden="true">
+        <figure class="col-a"><img src="capa-pizzaria.webp" alt=""><figcaption>Fornello Pizzaria</figcaption></figure>
+        <figure class="col-b"><img src="capa-hamburgueria.webp" alt=""><figcaption>Seis Irmãos Burger</figcaption></figure>
+        <figure class="col-c"><img src="capa-psicologa.webp" alt=""><figcaption>Alessandra Bernardes</figcaption></figure>
+      </div>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+</header>
+
+<main class="wrap">
+
+  <section id="projetos">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">01 — PORTFÓLIO</span>
+        <h2>Todos os projetos, num lugar só</h2>
+        <p>Cada card abre o site correspondente. Filtre por área ou busque pelo nome — alimentação, saúde e beleza, lojas, serviços, automóveis e convites.</p>
+      </div>
+    </div>
+
+    <div class="filters">
+      <div class="filters-row" id="filters" role="group" aria-label="Filtrar projetos por categoria">
+        <label class="search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="search" type="search" placeholder="Buscar projeto…" aria-label="Buscar projeto pelo nome">
+        </label>
+      </div>
+    </div>
+
+    <p class="count-line" id="countLine" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <b>Nenhum projeto encontrado</b>
+      Tente outro nome ou limpe o filtro para ver a coleção inteira.
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">02 — SOBRE</span>
+        <h2>Quem faz</h2>
+      </div>
+    </div>
+    <div class="about-grid">
+      <div class="panel">
+        <h3>Jonathan Fragoso, de Ponta Grossa (PR)</h3>
+        <p>Estudo <strong>Análise e Desenvolvimento de Sistemas na UNOPAR</strong> e desenvolvimento web full stack e Python no <strong>SENAI</strong>. Na disciplina de Algoritmos e Programação Estruturada, fechei com <strong>93 de 100</strong>.</p>
+        <p>Este portfólio nasceu de um desafio simples: pegar referências em vídeo e reconstruir cada experiência em português, com código próprio em <strong>HTML, CSS e JavaScript</strong> — parallax, carrinhos, filtros, simuladores e formulários que chegam prontos no WhatsApp.</p>
+        <div class="facts">
+          <div class="fact"><b>36</b><span>projetos nesta página</span></div>
+          <div class="fact"><b>6</b><span>áreas de negócio atendidas</span></div>
+          <div class="fact"><b>UNOPAR</b><span>ADS em andamento</span></div>
+          <div class="fact"><b>SENAI</b><span>Full stack + Python</span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Habilidades</h3>
+        <div id="skills"></div>
+        <div class="stack" aria-label="Tecnologias">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>Node.js</span><span>VS Code</span><span>Responsivo</span><span>Parallax</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">03 — SERVIÇOS</span>
+        <h2>O que eu posso fazer por você</h2>
+        <p>Os mesmos recursos que aparecem nos projetos acima, aplicados ao seu negócio ou à sua festa.</p>
+      </div>
+    </div>
+    <div class="services">
+      <article class="service">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></div>
+        <h3>Site para o seu negócio</h3>
+        <p>Cafeteria, barbearia, clínica, restaurante: uma página que apresenta, convence e recebe o pedido.</p>
+        <ul>
+          <li>Cardápio ou serviços com preços</li>
+          <li>Agendamento e pedido pelo WhatsApp</li>
+          <li>Animações e parallax na rolagem</li>
+          <li>Perfeito no celular e no computador</li>
+        </ul>
+      </article>
+      <article class="service">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l-1.5 9h-13z"/><path d="M4 7 3 3H1.5M8 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm9 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg></div>
+        <h3>Loja com carrinho</h3>
+        <p>Vitrine de produtos com filtros, busca e carrinho que fecha a compra direto no seu WhatsApp.</p>
+        <ul>
+          <li>Catálogo com categorias e preços</li>
+          <li>Carrinho com quantidades e total</li>
+          <li>Escolha de cor, tamanho e entrega</li>
+          <li>Pedido pronto para enviar</li>
+        </ul>
+      </article>
+      <article class="service">
+        <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="m3 8 9 6 9-6"/></svg></div>
+        <h3>Convite interativo</h3>
+        <p>Casamento, aniversário ou formatura: o convidado abre o envelope, ouve a música e confirma presença.</p>
+        <ul>
+          <li>Abertura animada e contagem regressiva</li>
+          <li>Local com mapa e manual do convidado</li>
+          <li>Confirmação de presença (RSVP)</li>
+          <li>Lista de presentes e Pix</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="steps" style="margin-top:56px">
+      <div class="step"><span class="num">PASSO 1</span><h3>Você conta a ideia</h3><p>Um site que viu, um vídeo de referência ou só o nome do negócio — qualquer ponto de partida serve.</p></div>
+      <div class="step"><span class="num">PASSO 2</span><h3>Eu monto a página</h3><p>Visual, textos, fotos, preços e os efeitos de rolagem, tudo em português e pensado para o celular.</p></div>
+      <div class="step"><span class="num">PASSO 3</span><h3>Você revisa</h3><p>Ajustamos cores, informações e detalhes até ficar do seu jeito.</p></div>
+      <div class="step"><span class="num">PASSO 4</span><h3>Vai para o ar</h3><p>Você recebe a página pronta para compartilhar — e os arquivos organizados, se quiser guardar.</p></div>
+    </div>
+  </section>
+
+  <section id="pedido" style="padding-bottom:0">
+    <div class="brief">
+      <span class="sec-num" style="color:var(--accent)">04 — PEDIDO</span>
+      <h2>Quer um site <span class="hl">assim?</span></h2>
+      <p>Monte o pedido em 30 segundos: escolha o tipo, conte a ideia e copie a mensagem pronta para me enviar onde você costuma falar comigo.</p>
+      <div class="brief-grid">
+        <form id="briefForm">
+          <div class="field">
+            <label for="fTipo">Tipo de projeto</label>
+            <select id="fTipo">
+              <option>Site para meu negócio</option>
+              <option>Loja com carrinho</option>
+              <option>Convite interativo</option>
+              <option>Outro projeto</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fNome">Nome do negócio ou da festa</label>
+            <input id="fNome" type="text" placeholder="Ex.: Barbearia do Rafa" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="fRef">Um projeto daqui que você curtiu (opcional)</label>
+            <select id="fRef"><option value="">Nenhum em especial</option></select>
+          </div>
+          <div class="field">
+            <label for="fIdeia">Sua ideia, em poucas palavras</label>
+            <textarea id="fIdeia" placeholder="Ex.: Quero uma página com meus serviços, preços e botão de agendar pelo WhatsApp."></textarea>
+          </div>
+        </form>
+        <div class="preview">
+          <h3>MENSAGEM PRONTA</h3>
+          <pre id="previewText"></pre>
+          <button class="copy-btn" id="copyBtn" type="button">Copiar mensagem</button>
+          <p class="copy-note" id="copyNote" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#topo"><span class="brand-mark">&lt;/&gt;</span><span>Jonathan Fragoso<small>Desenvolvedor web · Ponta Grossa, PR</small></span></a>
+        <p style="margin-top:16px">24 sites, 2 projetos interativos e 10 convites em HTML, CSS e JavaScript — cada um abre a partir do seu card, aqui nesta página.</p>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#pedido">Pedir um site</a>
+      </nav>
+    </div>
+    <div class="copyright">
+      <span>© <span id="year"></span> Jonathan Fragoso</span>
+      <span class="mono">HTML · CSS · JavaScript · Python</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
