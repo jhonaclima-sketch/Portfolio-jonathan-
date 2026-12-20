@@ -27,6 +27,7 @@ var PROJECTS = [
  {slug:"carzone-concessionaria",name:"CarZone Concessionária",cat:"Automóveis",desc:"Concessionária premium com busca e filtros de veículos, destaques com preços, avaliação do usado e simulador de financiamento.",tags:["Busca","Avaliação","Financiamento"],folder:"carzone-concessionaria-publicado",img:"hero.jpg"},
  {slug:"simulador-cdi",name:"Simulador CDI",cat:"Interativos",desc:"Simulador de investimento em CDI: valor, percentual, prazo e aporte mensal, com bruto, IR regressivo, líquido e média por mês na hora.",tags:["Calculadora","IR regressivo","Aportes"],folder:"simulador-cdi-publicado",img:"",cover:"📈",bg:"linear-gradient(135deg,#0f5132,#198754 55%,#7fd6a4)"},
  {slug:"login-interativo",name:"Login Interativo",cat:"Interativos",desc:"Card de login com cordinha: puxa para abrir, a cada puxada o card vira em 3D e muda de cor, com validação e modo criar conta.",tags:["Animação 3D","Formulário","7 temas"],folder:"login-interativo-publicado",img:"",cover:"🔐",bg:"linear-gradient(135deg,#3b1d8f,#7c3aed 55%,#c4b5fd)"},
+ {slug:"painel-administrativo",name:"Painel Administrativo",cat:"Interativos",desc:"Dashboard administrativo roxo escuro com 6 telas, gráficos animados, métricas, tabela de pedidos com busca e filtros e tema claro/escuro.",tags:["Dashboard","Gráficos","Tema claro/escuro"],folder:"painel-administrativo-publicado",img:"",cover:"📊",bg:"linear-gradient(135deg,#2a0a4a,#6d28d9 55%,#c4b5fd)"},
  {slug:"convite-alessandra-e-jonathan",name:"Convite Modelo 1 — Creme",cat:"Convites",desc:"Envelope interativo em creme com aquarela do casal na praia ao pôr do sol, contagem regressiva, cerimônia e presentes.",tags:["Envelope","Contagem regressiva","Presentes"],folder:"convite-1-publicado",img:"foto.jpg"},
  {slug:"convite-alessandra-e-jonathan-modelo-animado",name:"Convite Modelo 2 — Animado",cat:"Convites",desc:"Cerimônia dourada ao pôr do sol com envelope animado, alianças, pétalas e pombas até o cartão final.",tags:["Animação","Alianças","Pétalas"],folder:"convite-2-publicado",img:"fundo.webp"},
  {slug:"convite-alessandra-e-jonathan-azul",name:"Convite Modelo 3 — Azul e Dourado",cat:"Convites",desc:"Azul e dourado com envelope interativo, música, carrossel de fotos, contagem regressiva, RSVP e manual do convidado.",tags:["Música","RSVP","Manual do convidado"],folder:"convite-3-azul-publicado",img:"foto.jpg"},
@@ -39,6 +40,14 @@ var PROJECTS = [
  {slug:"convite-alessandra-e-jonathan-cinematografico",name:"Convite Modelo 10 — Cinematográfico",cat:"Convites",desc:"Porta dupla creme e dourada abrindo para a luz, corredor de rosas, nomes na coroa de rosas brancas, contagem e RSVP.",tags:["Cinematográfico","Contagem regressiva","RSVP"],folder:"convite-10-cinematografico-publicado",img:"porta.webp"}
 ];
 var PUBLIC_LINKS = {
+ "painel-administrativo":"https://jhonaclima-sketch.github.io/painel-administrativo/",
+ "fornello-pizzaria":"https://jhonaclima-sketch.github.io/fornello-pizzaria/",
+ "lumina-clinica-de-estetica":"https://jhonaclima-sketch.github.io/lumina-clinica/",
+ "conto-culinario-restaurante":"https://jhonaclima-sketch.github.io/conto-culinario/",
+ "skincare-interativo":"https://jhonaclima-sketch.github.io/skincare-interativo/",
+ "litho-arquitetura":"https://jhonaclima-sketch.github.io/litho-arquitetura/",
+ "simulador-cdi":"https://jhonaclima-sketch.github.io/simulador-cdi/",
+ "login-interativo":"https://jhonaclima-sketch.github.io/login-interativo/",
  "afterhours-barbearia":"https://muse.ai/s/afterhours-barbearia-mxk6txvxuhxfhxjq/o86pKNPq66Ek6GoUUXSHqaeI4WUKPaDOHQUvaq17Gao",
  "alessandra-bernardes-psicologia":"https://muse.ai/s/alessandra-bernardes-psicologia-xgc6txvxue3vis/7Azio1mcyhzObW2hFfxgl6z2mdK-zD4OZYPRFUqgGi0",
  "alessandra-bernardes-psicologia-modelo-2":"https://muse.ai/s/alessandra-bernardes-11d96bf6-lr6txvxu5xi0xfl/zH_wuY1gAsSjbp5EN8hC_mUcp2tCyzQX_Eo4gyiAOwk",
