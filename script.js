@@ -1,5 +1,5 @@
 
-var CATS = ["Todos","Alimentação","Saúde & beleza","Lojas","Serviços","Automóveis","Interativos","Vitrines","Convites"];
+var CATS = ["Todos","Alimentação","Saúde & beleza","Lojas","Serviços","Automóveis","Interativos","Convites"];
 var PROJECTS = [
  {slug:"cafeteria-parallax",name:"Aroma Café",cat:"Alimentação",desc:"Cafeteria com parallax na xícara: vapor subindo, leite escorrendo e grãos flutuando, cardápio com preços e pedido pelo WhatsApp.",tags:["Parallax","Cardápio","WhatsApp"],folder:"cafeteria-parallax-publicado",img:"xicara.jpg"},
  {slug:"seis-irmaos-burger",name:"Seis Irmãos Burger",cat:"Alimentação",desc:"Hamburgueria cinematográfica: smash duplo com queijo derretendo, camadas do lanche em 3D, cardápio e pedido pelo WhatsApp.",tags:["3D na rolagem","Cardápio","WhatsApp"],folder:"seis-irmaos-burger-publicado",img:"hero.jpg"},
@@ -151,7 +151,7 @@ function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f
 var activeCat = "Todos", query = "";
 var filtersEl = document.getElementById("filters");
 CATS.forEach(function(cat){
-  var n = cat==="Todos" ? PROJECTS.length : PROJECTS.filter(function(p){return p.cat===cat}).length;
+  var n = cat==="Todos" ? PROJECTS.filter(function(p){return p.cat!=="Vitrines"}).length : PROJECTS.filter(function(p){return p.cat===cat}).length;
   var b = document.createElement("button");
   b.className = "chip"; b.type = "button";
   b.setAttribute("aria-pressed", cat===activeCat ? "true" : "false");
@@ -192,6 +192,7 @@ function cardHTML(p){
 }
 function render(){
   var list = PROJECTS.filter(function(p){
+    if (p.cat === "Vitrines") return false;
     if (activeCat !== "Todos" && p.cat !== activeCat) return false;
     if (query && norm(p.name + " " + p.cat + " " + p.desc + " " + p.tags.join(" ")).indexOf(query) === -1) return false;
     return true;
@@ -199,11 +200,15 @@ function render(){
   document.getElementById("grid").innerHTML = list.map(cardHTML).join("");
   document.getElementById("empty").hidden = list.length > 0;
   document.getElementById("countLine").innerHTML =
-    "Mostrando <b>" + list.length + "</b> de <b>" + PROJECTS.length + "</b> projetos" +
+    "Mostrando <b>" + list.length + "</b> de <b>" + PROJECTS.filter(function(p){return p.cat!=="Vitrines"}).length + "</b> projetos" +
     (activeCat !== "Todos" ? " em <b>" + esc(activeCat) + "</b>" : "") +
     (query ? " para a busca atual" : "") + ". Toque num card para abrir o site.";
 }
 render();
+
+/* vitrines: seção própria com os 24 cards */
+document.getElementById("vitrinesGrid").innerHTML =
+  PROJECTS.filter(function(p){return p.cat==="Vitrines"}).map(cardHTML).join("");
 
 /* skills */
 document.getElementById("skills").innerHTML = SKILLS.map(function(s){
